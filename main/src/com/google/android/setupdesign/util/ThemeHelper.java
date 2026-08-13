@@ -199,7 +199,7 @@ public final class ThemeHelper {
    * color is generically about background color.
    */
   public static boolean shouldApplyFullDynamicColor(@NonNull Context context) {
-    return PartnerConfigHelper.isSetupWizardFullDynamicColorEnabled(context);
+    return true;
   }
 
   /** Returns {@code true} if this {@code context} should applied Glif expressive style. */
@@ -243,8 +243,7 @@ public final class ThemeHelper {
     boolean isSetupFlow = WizardManagerHelper.isAnySetupWizard(activity.getIntent());
     boolean isDayNightEnabled = isSetupWizardDayNightEnabled(context);
 
-    boolean isSUWFullDynamicColorEnabled =
-        PartnerConfigHelper.isSetupWizardFullDynamicColorEnabled(context);
+    boolean isSUWFullDynamicColorEnabled = true;
 
     if (!isSetupFlow || (BuildCompatUtils.isAtLeastU() && isSUWFullDynamicColorEnabled)) {
       // return theme for outside setup flow

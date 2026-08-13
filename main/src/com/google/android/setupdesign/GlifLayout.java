@@ -750,6 +750,11 @@ public class GlifLayout extends PartnerCustomizationLayout {
     return embeddedActivityOnePaneEnabled && activityEmbedded;
   }
 
+  @Override
+  public boolean useFullDynamicColor() {
+    return true;
+  }
+
   /** Updates the background color of this layout with the partner-customizable background color. */
   private void updateContentBackgroundColorWithPartnerConfig() {
     // If full dynamic color enabled which means this activity is running outside of setup
